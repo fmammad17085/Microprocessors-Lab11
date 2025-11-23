@@ -1,9 +1,9 @@
-// -------- SLAVE (simple version) --------
+//SLAVE (simple version)
 
 
 #include <avr/io.h>
 
-// -------- UART --------
+// UART
 void uart_init(void)
 {
   // (20-1):  UBRR0 = FCPU / (16×BAUD) – 1, For 16 MHz and 9600 baud = 103 
@@ -23,7 +23,7 @@ void uart_send(char c)
     // Datasheet: Section 19.10.1 UDR0 – USART I/O Data Register
 }
 
-// Convert number → ASCII and send via UART
+// Convert number to ASCII and send via UART
 void uart_send_number(uint8_t v)
 {
     uart_send( (v/100) + '0' );
@@ -32,7 +32,7 @@ void uart_send_number(uint8_t v)
     uart_send('\n');
 }
 
-// -------- SPI SLAVE --------
+// SPI SLAVE
 void SPI_SlaveInit(void)
 {
    // MISO (PB4) must be output for SPI Slave
