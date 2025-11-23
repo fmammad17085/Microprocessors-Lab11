@@ -1,4 +1,4 @@
-// MASTER (sends 85 -> 170 -> 255 every second)
+// MASTER (sends 85 170 255 every second)
 
 #define F_CPU 16000000UL
 
