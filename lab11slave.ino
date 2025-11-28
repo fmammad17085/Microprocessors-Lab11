@@ -1,5 +1,3 @@
-//SLAVE (simple version)
-
 
 #include <avr/io.h>
 
@@ -46,7 +44,7 @@ void SPI_SlaveInit(void)
 uint8_t SPI_SlaveReceive(void)
 {
   // Wait for transfer complete
-    // SPIF = 1 → transfer finished (18.5.1)
+    // SPIF = 1 - transfer finished (18.5.1)
     while (!(SPSR & (1 << SPIF)));
     return SPDR;
 }
